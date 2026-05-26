@@ -1,0 +1,16 @@
+[package]
+name = "blitz-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Gbadamosi Tolulope <tolulopegbadamosi644@gmail.com>"]
+description = "CLI for Blitz compression engine"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Tempest00-max/blitz-compress"
+
+[[bin]]
+name = "blitz"
+path = "src/main.rs"
+
+[dependencies]
+blitz-core = { path = "../blitz-core" }
+clap = { version = "4.5", features = ["derive"] }

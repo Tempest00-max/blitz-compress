@@ -1,0 +1,13 @@
+[package]
+name = "blitz-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["Gbadamosi Tolulope <tolulopegbadamosi644@gmail.com>"]
+description = "Ultra-fast LZ77+FSE compression engine core"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Tempest00-max/blitz-compress"
+
+[dependencies]
+crc32fast = "1.4"
+
+[dev-dependencies]

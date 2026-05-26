@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/blitz-core",
+    "crates/blitz-cli",
+    "crates/blitz-bench"
+]
+resolver = "2"
+
+# Aggressive optimizations for maximum compression throughput
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

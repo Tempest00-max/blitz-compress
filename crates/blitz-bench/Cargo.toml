@@ -1,0 +1,22 @@
+[package]
+name = "blitz-bench"
+version = "0.1.0"
+edition = "2021"
+authors = ["Gbadamosi Tolulope <tolulopegbadamosi644@gmail.com>"]
+description = "Benchmarks for Blitz compression engine"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Tempest00-max/blitz-compress"
+
+[dependencies]
+blitz-core = { path = "../blitz-core" }
+criterion = { version = "0.5", features = ["html_reports"] }
+lz4_flex = "0.11"
+zstd = "0.13"
+
+[[bench]]
+name = "compression"
+harness = false
+
+[[bench]]
+name = "fast"
+harness = false
